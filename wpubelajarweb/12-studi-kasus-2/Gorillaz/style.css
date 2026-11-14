@@ -1,0 +1,257 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h2, h3 {
+  font-family: poppins, sans-serif;
+  font-weight: 600;
+  color: #202124;
+}
+
+.artist-name {
+  color: #ffffff;  
+  font-family: 'Boldonse', sans-serif;
+  font-weight: 400;
+  font-size: 72px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+body {
+  font-family: inter, sans-serif;
+  background-color: #dd8400;
+  color: #202124;
+  line-height: 1.6;
+  text-align: center;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 960px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 20px 20px;
+}
+
+.card {
+  background-color: #ffffff;
+  border: 1px solid #dadce0;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 24px;
+}
+
+.header {
+  padding: 60px 20px 40px;
+}
+
+.artist-name {
+  font-size: 100px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+}
+
+.genre-list {
+  list-style: none;
+}
+
+.pill {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 20px;
+  margin: 5px;
+  border-radius: 999px;
+}
+
+.pill:nth-child(1) {
+  color: #ffaa0c;
+  background-color: #000000;
+}
+
+.pill:nth-child(2) {
+  color: #ff7878;
+  background-color: #000000;
+}
+
+.pill:nth-child(3) {
+  color: #9abdff;
+  background-color: #000000;
+}
+
+.profile-card {
+  width: 720px;
+  max-width: 100%;
+  margin: 0 auto 40px;
+}
+
+.profile-photo {
+  display: block;
+  width: 200px;
+  height: 200px;
+  margin: 0 auto 30px;
+  border-radius: 50%;
+  border: 2px solid #fbbc05;
+  object-fit: cover;
+}
+
+.bio {
+  text-align: center;
+  font-size: 17px;
+  color: #5f6368;
+  margin-bottom: 16px;
+}
+
+.bio:last-child {
+  margin-bottom: 0;
+}
+
+.stats {
+  margin-bottom: 50px;
+  font-size: 0;
+}
+
+.stat-box {
+  display: inline-block;
+  vertical-align: top;
+  width: 280px;
+  max-width: 100%;
+  margin: 10px;
+  padding: 30px 20px;
+  background-color: #ffffff;
+  border: 1px solid #dadce0;  
+  border-radius: 12px;
+  border-bottom: 5px solid #14760f;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+}
+
+.stat-box:nth-child(2) {
+  border-bottom-color: #1c1c1c;
+}
+
+.stat-box:nth-child(3) {
+  border-bottom-color: #1c1c1c;
+}
+
+.stat-number {
+  display: block;
+  font-size: 40px;  
+  font-weight: 700;
+  color: #000000;
+}
+
+.stat-box:nth-child(2) .stat-number {
+  color: #1c1c1c;
+}
+
+.stat-box:nth-child(3) .stat-number {
+  color: #1c1c1c;
+} 
+
+.stat-label {
+  display: block;
+  margin-top: 6px;
+  color: #5f6368;
+}
+
+.discography {
+  margin-bottom: 50px;
+  font-size: 0;
+}
+
+.discography .section-title {
+  font-size: 28px;
+}
+
+.album-card {
+  display: inline-block;
+  vertical-align: top;
+  width: 280px;
+  max-width: 100%;
+  margin: 15px;
+  padding: 20px;
+  font-size: 16px;
+}
+
+.album-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-bottom: 16px;
+  border-radius: 10px;
+}
+
+.album-title {
+  font-size: 19px;
+  min-height: 56px;
+  margin-bottom: 4px;
+}
+
+.album-year {
+  color: #5f6368;
+  margin-bottom: 16px;
+}
+
+.btn {
+  display: inline-block;
+  background-color: #bebebe;
+  color: #ffffff;
+  font-weight: 600;
+  padding: 10px 28px;
+  border-radius: 999px;
+}
+
+.btn:hover {
+  background-color: #ffc400;
+}
+
+.social {
+  width: 720px;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.social-btn {
+  display: inline-block;
+  background-color: transparent;
+  color: #4b4b4b;
+  font-weight: 600; 
+  padding: 12px 28px;
+  margin: 8px;
+  border: 2px solid #d0d0d0;
+  border-radius: 999px;
+}
+
+.social-btn:hover {
+  background-color: #ff0000;
+  color: #ffffff;
+}
+
+.footer {
+  margin-top: 40px;
+  padding: 30px 20px;
+  background-color: #000000;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.footer p {
+  margin-bottom: 4px;
+}
+
+.footer a {
+  color: #1a73e8;
+  font-weight: 700;
+}
